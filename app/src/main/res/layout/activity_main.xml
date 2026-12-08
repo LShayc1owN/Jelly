@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/page"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="30dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="28dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityHeading="true"
+            android:fontFamily="sans-serif-black"
+            android:text="@string/app_name"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textSize="40sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="@string/app_description"
+            android:textColor="?android:attr/textColorSecondary"
+            android:textSize="17sp" />
+
+        <Switch
+            android:id="@+id/scroll_to_top_switch"
+            style="@style/JellyFeatureTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:minHeight="52dp"
+            android:switchPadding="16dp"
+            android:text="@string/scroll_to_top" />
+
+        <TextView
+            style="@style/JellyFeatureDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/scroll_description" />
+
+        <Switch
+            android:id="@+id/force_top_switch"
+            style="@style/JellyFeatureTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:minHeight="48dp"
+            android:switchPadding="16dp"
+            android:text="@string/force_top" />
+
+        <TextView
+            style="@style/JellyFeatureDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/force_top_description" />
+
+        <Switch
+            android:id="@+id/avoid_refresh_switch"
+            style="@style/JellyFeatureTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:minHeight="48dp"
+            android:switchPadding="16dp"
+            android:text="@string/avoid_refresh" />
+
+        <TextView
+            style="@style/JellyFeatureDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/avoid_refresh_description" />
+
+        <Switch
+            android:id="@+id/generic_apps_switch"
+            style="@style/JellyFeatureTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:minHeight="48dp"
+            android:switchPadding="16dp"
+            android:text="@string/generic_apps" />
+
+        <TextView
+            style="@style/JellyFeatureDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/generic_apps_description" />
+
+        <TextView
+            style="@style/JellyFeatureTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="23dp"
+            android:text="@string/top_mode" />
+
+        <RadioGroup
+            android:id="@+id/top_mode_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/top_mode_page"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/top_mode_page" />
+
+            <RadioButton
+                android:id="@+id/top_mode_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/top_mode_container" />
+        </RadioGroup>
+
+        <TextView
+            style="@style/JellyFeatureDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/top_mode_description" />
+
+        <TextView
+            style="@style/JellySectionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:accessibilityHeading="true"
+            android:text="@string/rules_title" />
+
+        <TextView
+            style="@style/JellyFeatureDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/rules_description" />
+
+        <TextView
+            android:id="@+id/rule_status"
+            style="@style/JellyFeatureDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/rule_status_empty" />
+
+        <EditText
+            android:id="@+id/rule_source"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/rule_source_hint"
+            android:importantForAutofill="no"
+            android:inputType="textUri"
+            android:minHeight="48dp"
+            android:selectAllOnFocus="true"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/check_update"
+            style="@style/JellyAction"
+            android:text="@string/check_update" />
+
+        <Button
+            android:id="@+id/apply_update"
+            style="@style/JellyAction"
+            android:enabled="false"
+            android:text="@string/apply_update" />
+
+        <Button
+            android:id="@+id/rollback_remote"
+            style="@style/JellyAction"
+            android:enabled="false"
+            android:text="@string/rollback_remote" />
+
+        <Button
+            android:id="@+id/import_rules"
+            style="@style/JellyAction"
+            android:text="@string/import_rules" />
+
+        <Button
+            android:id="@+id/export_rules"
+            style="@style/JellyAction"
+            android:text="@string/export_rules" />
+
+        <Button
+            android:id="@+id/rollback_user"
+            style="@style/JellyAction"
+            android:enabled="false"
+            android:text="@string/rollback_user" />
+
+        <Button
+            android:id="@+id/export_diagnostics"
+            style="@style/JellyAction"
+            android:text="@string/export_diagnostics" />
+
+        <Button
+            android:id="@+id/clear_diagnostics"
+            style="@style/JellyAction"
+            android:text="@string/clear_diagnostics" />
+
+        <TextView
+            android:id="@+id/operation_status"
+            style="@style/JellyFeatureDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:accessibilityLiveRegion="polite" />
+
+        <TextView
+            style="@style/JellyFeatureTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="23dp"
+            android:text="@string/side_button_feedback" />
+
+        <TextView
+            style="@style/JellyFeatureDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/planned" />
+
+        <TextView
+            style="@style/JellyFeatureTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="23dp"
+            android:text="@string/launcher_gesture" />
+
+        <TextView
+            style="@style/JellyFeatureDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/planned" />
+
+        <TextView
+            style="@style/JellyFeatureDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="@string/setup_hint" />
+    </LinearLayout>
+</ScrollView>

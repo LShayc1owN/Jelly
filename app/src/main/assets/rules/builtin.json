@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "revision": "builtin-1",
+  "disabledRuleIds": [],
+  "rules": [
+    {
+      "id": "builtin.settings.home",
+      "enabled": true,
+      "packageNames": ["com.android.settings"],
+      "activityNames": [],
+      "viewConditions": {
+        "classNames": [],
+        "resourceIds": ["scroll_headers"],
+        "ancestorClasses": [],
+        "requireVisible": true
+      },
+      "targetSelector": {
+        "classNames": ["androidx.recyclerview.widget.RecyclerView"],
+        "resourceIds": ["scroll_headers"],
+        "ancestorClasses": [],
+        "minVisibleWidthFraction": 0.0,
+        "minVisibleHeightFraction": 0.0
+      },
+      "adapterId": "settings.home",
+      "topMode": "page_logical_top",
+      "scrollAction": {
+        "actionId": "auto",
+        "position": 0,
+        "offset": 0,
+        "durationMs": 300,
+        "stopFling": true,
+        "stopNestedNonTouch": true,
+        "finalAlign": true
+      },
+      "animationEnabled": true,
+      "animationDurationMs": 300,
+      "refreshAvoidance": "safe_direct",
+      "fallbackPolicy": "next_rule"
+    },
+    {
+      "id": "builtin.xiaohongshu.discover",
+      "enabled": true,
+      "packageNames": ["com.xingin.xhs"],
+      "activityNames": [],
+      "viewConditions": {
+        "classNames": ["com.xingin.xhs.homepage.explorefeed.mainfeed.view.FeedRecyclerView"],
+        "resourceIds": [],
+        "ancestorClasses": ["androidx.viewpager.widget.ViewPager"],
+        "requireVisible": true
+      },
+      "targetSelector": {
+        "classNames": ["com.xingin.xhs.homepage.explorefeed.mainfeed.view.FeedRecyclerView"],
+        "resourceIds": [],
+        "ancestorClasses": ["androidx.viewpager.widget.ViewPager"],
+        "minVisibleWidthFraction": 0.75,
+        "minVisibleHeightFraction": 0.3333
+      },
+      "adapterId": "xiaohongshu.discover",
+      "topMode": "container_top",
+      "scrollAction": {
+        "actionId": "auto",
+        "position": 0,
+        "offset": 0,
+        "durationMs": 300,
+        "stopFling": true,
+        "stopNestedNonTouch": true,
+        "finalAlign": true
+      },
+      "animationEnabled": true,
+      "animationDurationMs": 300,
+      "refreshAvoidance": "safe_direct",
+      "fallbackPolicy": "next_rule"
+    },
+    {
+      "id": "builtin.bilibili.recommend",
+      "enabled": true,
+      "packageNames": ["tv.danmaku.bili"],
+      "activityNames": [],
+      "viewConditions": {
+        "classNames": [],
+        "resourceIds": ["recycler_view"],
+        "ancestorClasses": ["androidx.viewpager.widget.ViewPager"],
+        "requireVisible": true
+      },
+      "targetSelector": {
+        "classNames": [],
+        "resourceIds": ["recycler_view"],
+        "ancestorClasses": ["androidx.viewpager.widget.ViewPager"],
+        "minVisibleWidthFraction": 0.75,
+        "minVisibleHeightFraction": 0.3333
+      },
+      "adapterId": "bilibili.recommend",
+      "topMode": "page_logical_top",
+      "scrollAction": {
+        "actionId": "auto",
+        "position": 0,
+        "offset": 0,
+        "durationMs": 300,
+        "stopFling": true,
+        "stopNestedNonTouch": true,
+        "finalAlign": true
+      },
+      "animationEnabled": true,
+      "animationDurationMs": 300,
+      "refreshAvoidance": "safe_direct",
+      "fallbackPolicy": "next_rule"
+    },
+    {
+      "id": "builtin.wechat.conversations",
+      "enabled": true,
+      "packageNames": ["com.tencent.mm"],
+      "minVersionCode": 3085,
+      "maxVersionCode": 3085,
+      "activityNames": ["com.tencent.mm.ui.LauncherUI"],
+      "viewConditions": {
+        "classNames": ["com.tencent.mm.ui.conversation.ConversationListView"],
+        "resourceIds": [],
+        "ancestorClasses": [],
+        "requireVisible": true
+      },
+      "targetSelector": {
+        "classNames": ["com.tencent.mm.ui.conversation.ConversationListView"],
+        "resourceIds": [],
+        "ancestorClasses": [],
+        "minVisibleWidthFraction": 0.0,
+        "minVisibleHeightFraction": 0.0
+      },
+      "adapterId": "wechat.conversations",
+      "topMode": "container_top",
+      "scrollAction": {
+        "actionId": "wechat.smooth_to_top",
+        "position": 0,
+        "offset": 0,
+        "durationMs": 300,
+        "stopFling": true,
+        "stopNestedNonTouch": true,
+        "finalAlign": false
+      },
+      "animationEnabled": true,
+      "animationDurationMs": 300,
+      "refreshAvoidance": "safe_direct",
+      "fallbackPolicy": "next_rule"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jelly</string>
+    <string name="app_description">安卓工具箱模块</string>
+    <string name="scroll_to_top">点击状态栏回到顶部</string>
+    <string name="scroll_description">系统设置、小红书、哔哩哔哩和微信使用内置适配。其他应用可通过 JSON 规则扩展。</string>
+    <string name="force_top">强制回到最顶</string>
+    <string name="force_top_description">对齐列表第一项，展开支持的折叠页头。系统设置、小红书发现页和微信会话列表支持平滑回顶，其他页面可能直接跳转。</string>
+    <string name="avoid_refresh">避免回顶刷新</string>
+    <string name="avoid_refresh_description">回顶时直接定位，不播放动画。手动下拉仍可刷新。</string>
+    <string name="generic_apps">通用 App 适配</string>
+    <string name="generic_apps_description">仅在 JSON 规则已匹配当前页面、但专用适配失败时尝试唯一的标准滚动容器。默认关闭。</string>
+    <string name="top_mode">顶部范围</string>
+    <string name="top_mode_page">页面逻辑顶部</string>
+    <string name="top_mode_container">仅当前容器</string>
+    <string name="top_mode_description">页面逻辑顶部会处理支持的折叠页头和外层容器。仅当前容器只滚动目标列表。</string>
+    <string name="rules_title">回顶规则</string>
+    <string name="rules_description">用户规则优先于 GitHub、内置 JSON 和 Kotlin 适配。规则失败时自动回退；明确关闭的规则不会回退。</string>
+    <string name="rule_source_hint">GitHub JSON 地址（HTTPS）</string>
+    <string name="check_update">检查更新</string>
+    <string name="apply_update">应用更新</string>
+    <string name="rollback_remote">回滚 GitHub 规则</string>
+    <string name="import_rules">导入 JSON</string>
+    <string name="export_rules">导出 JSON</string>
+    <string name="rollback_user">恢复上次用户规则</string>
+    <string name="export_diagnostics">导出诊断日志</string>
+    <string name="clear_diagnostics">清空诊断日志</string>
+    <string name="rule_status_empty">尚未加载规则</string>
+    <string name="rule_status_format">用户 %1$d · GitHub %2$d · 内置 %3$d · 当前修订 %4$s</string>
+    <string name="pending_update_format">待应用 %1$s，共 %2$d 条\n%3$s</string>
+    <string name="operation_running">正在处理…</string>
+    <string name="operation_success">操作完成</string>
+    <string name="operation_failed">操作失败：%1$s</string>
+    <string name="update_unchanged">规则源没有变化。</string>
+    <string name="no_pending_update">没有待应用的更新。</string>
+    <string name="no_remote_backup">没有可回滚的 GitHub 规则。</string>
+    <string name="no_user_backup">没有可恢复的用户规则。</string>
+    <string name="import_success">已导入用户规则</string>
+    <string name="export_success">已生成导出文件</string>
+    <string name="diagnostics_empty">诊断日志为空</string>
+    <string name="side_button_feedback">按压侧边按键微交互反馈</string>
+    <string name="launcher_gesture">桌面 PageControl 滑动手势</string>
+    <string name="planned">计划中</string>
+    <string name="setup_hint">在 LSPosed 中启用 Jelly，勾选「系统界面」和需要回顶的应用。规则变更在下一次点按时生效。</string>
+
+    <string-array name="xposed_scope">
+        <item>com.android.systemui</item>
+        <item>com.android.settings</item>
+        <item>com.xingin.xhs</item>
+        <item>tv.danmaku.bili</item>
+        <item>com.tencent.mm</item>
+    </string-array>
+</resources>
