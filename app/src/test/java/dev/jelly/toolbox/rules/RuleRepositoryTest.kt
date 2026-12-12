@@ -75,9 +75,11 @@ class RuleRepositoryTest {
         val update = repository.savePendingRemote(document("remote-2", "feed")).getOrThrow()
         assertTrue(update.changed)
         assertTrue(repository.hasPendingRemote())
+        assertEquals(update, repository().pendingUpdate())
         assertEquals(null, repository.remoteRevision())
 
         assertTrue(repository.applyPendingRemote().isSuccess)
+        assertEquals(null, repository.pendingUpdate())
         assertFalse(repository.hasPendingRemote())
         assertEquals("remote-2", repository.remoteRevision())
         assertFalse(repository.hasRemoteBackup())

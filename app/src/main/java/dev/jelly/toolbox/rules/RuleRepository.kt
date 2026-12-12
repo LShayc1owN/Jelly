@@ -120,13 +120,23 @@ internal class RuleRepository(
             // An unchanged source invalidates any older unconfirmed download.
             pending.delete()
         }
+        describeUpdate(current, document, changed)
+    }
+
+    fun pendingUpdate(): RemoteUpdate? {
+        val pending = file(PENDING_FILE)
+        if (!pending.exists()) return null
+        val current = readDocument(REMOTE_FILE, RuleSource.GITHUB, mutableListOf())
+        return describeUpdate(current, parseRuleDocument(pending.readText()), true)
+    }
+
+    private fun describeUpdate(current: RuleDocument?, document: RuleDocument, changed: Boolean) =
         RemoteUpdate(
             revision = document.revision,
             ruleCount = document.rules.size,
             changed = changed,
             summary = changeSummary(current?.rules.orEmpty(), document.rules),
         )
-    }
 
     fun applyPendingRemote(): Result<Unit> = runCatching {
         val pending = file(PENDING_FILE)

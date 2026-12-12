@@ -102,7 +102,9 @@ internal object JellyConfig {
     }
 
     fun runtimeState(context: Context): Bundle = options(context).apply {
-        putStringArrayList(KEY_TARGET_PACKAGES, RuleStore.targetPackages(context))
+        val targets = RuleStore.targetPackages(context)
+        if (JELLY_PACKAGE !in targets) targets.add(JELLY_PACKAGE)
+        putStringArrayList(KEY_TARGET_PACKAGES, targets)
         putString(KEY_DIAGNOSTIC_TOKEN, diagnosticToken(context))
     }
 

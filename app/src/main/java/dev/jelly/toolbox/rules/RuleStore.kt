@@ -46,6 +46,8 @@ internal object RuleStore {
     fun hasPendingRemote(context: Context): Boolean =
         repository(context).hasPendingRemote()
 
+    fun pendingUpdate(context: Context): RemoteUpdate? = repository(context).pendingUpdate()
+
     fun hasRemoteBackup(context: Context): Boolean =
         repository(context).hasRemoteBackup()
 

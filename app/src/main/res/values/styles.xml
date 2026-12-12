@@ -1,34 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.Jelly" parent="@android:style/Theme.Material.NoActionBar">
-        <item name="android:fontFamily">sans</item>
-        <item name="android:windowBackground">#1E1E1E</item>
-        <item name="android:colorBackground">#1E1E1E</item>
-        <item name="android:colorAccent">#C4B5FD</item>
-        <item name="android:textColorPrimary">#F4F2F8</item>
-        <item name="android:textColorSecondary">#BEB9C9</item>
-        <item name="android:windowLightStatusBar">false</item>
-        <item name="android:windowLightNavigationBar">false</item>
-    </style>
-    <style name="JellyFeatureTitle">
-        <item name="android:textSize">18sp</item>
-        <item name="android:textColor">?android:attr/textColorPrimary</item>
-        <item name="android:fontFamily">sans-serif-medium</item>
-    </style>
-    <style name="JellyFeatureDetail">
-        <item name="android:textSize">14sp</item>
-        <item name="android:textColor">?android:attr/textColorSecondary</item>
-    </style>
-    <style name="JellySectionTitle">
-        <item name="android:textSize">22sp</item>
-        <item name="android:textColor">?android:attr/textColorPrimary</item>
-        <item name="android:fontFamily">sans-serif-medium</item>
-    </style>
-    <style name="JellyAction">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:layout_marginTop">8dp</item>
-        <item name="android:minHeight">48dp</item>
-        <item name="android:textAllCaps">false</item>
+    <color name="launcher_background">#342550</color>
+    <color name="window_background">#F7F6FC</color>
+    <bool name="light_bars">true</bool>
+    <style name="Theme.Jelly" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:windowSplashScreenBackground">@color/window_background</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/light_bars</item>
     </style>
 </resources>

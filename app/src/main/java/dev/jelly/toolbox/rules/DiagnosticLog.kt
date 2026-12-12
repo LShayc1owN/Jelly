@@ -30,6 +30,7 @@ internal object DiagnosticLog {
 
     @Synchronized
     fun clear(context: Context) {
-        File(context.filesDir, FILE_NAME).delete()
+        val file = File(context.filesDir, FILE_NAME)
+        check(!file.exists() || file.delete()) { "无法清空诊断日志" }
     }
 }
