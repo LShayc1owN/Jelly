@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/icon.png" width="112" height="112" alt="Jelly 应用图标">
+  <img src="https://cdn.jsdelivr.net/gh/LShayc1owN/Jelly@160409a535a79ea88d5af75a7b6258603eea0591/docs/assets/icon.png" width="112" height="112" alt="Jelly 应用图标">
 </p>
 
 <h1 align="center">Jelly</h1>
@@ -18,10 +18,10 @@ Jelly 当前提供轻点状态栏回顶，并通过 JSON 规则扩展页面适�
 ## 界面预览
 
 <p align="center">
-  <img src="docs/screenshots/home.png" width="24%" alt="系统功能与回顶设置">
-  <img src="docs/screenshots/dark.png" width="24%" alt="深色模式">
-  <img src="docs/screenshots/rules.png" width="24%" alt="回顶规则">
-  <img src="docs/screenshots/diagnostics.png" width="24%" alt="诊断日志">
+  <img src="https://cdn.jsdelivr.net/gh/LShayc1owN/Jelly@160409a535a79ea88d5af75a7b6258603eea0591/docs/screenshots/home.png" width="24%" alt="系统功能与回顶设置">
+  <img src="https://cdn.jsdelivr.net/gh/LShayc1owN/Jelly@160409a535a79ea88d5af75a7b6258603eea0591/docs/screenshots/dark.png" width="24%" alt="深色模式">
+  <img src="https://cdn.jsdelivr.net/gh/LShayc1owN/Jelly@160409a535a79ea88d5af75a7b6258603eea0591/docs/screenshots/rules.png" width="24%" alt="回顶规则">
+  <img src="https://cdn.jsdelivr.net/gh/LShayc1owN/Jelly@160409a535a79ea88d5af75a7b6258603eea0591/docs/screenshots/diagnostics.png" width="24%" alt="诊断日志">
 </p>
 
 界面基于 Jetpack Compose 和 Material 3，默认跟随系统外观，也支持手动切换浅色与深色模式。

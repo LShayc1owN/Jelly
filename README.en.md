@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/icon.png" width="112" height="112" alt="Jelly app icon">
+  <img src="https://cdn.jsdelivr.net/gh/LShayc1owN/Jelly@160409a535a79ea88d5af75a7b6258603eea0591/docs/assets/icon.png" width="112" height="112" alt="Jelly app icon">
 </p>
 
 <h1 align="center">Jelly</h1>
@@ -18,10 +18,10 @@ Jelly currently lets you tap the status bar to scroll to the top, with JSON rule
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/home.png" width="24%" alt="System features and scroll-to-top settings">
-  <img src="docs/screenshots/dark.png" width="24%" alt="Dark mode">
-  <img src="docs/screenshots/rules.png" width="24%" alt="Scroll-to-top rules">
-  <img src="docs/screenshots/diagnostics.png" width="24%" alt="Diagnostics">
+  <img src="https://cdn.jsdelivr.net/gh/LShayc1owN/Jelly@160409a535a79ea88d5af75a7b6258603eea0591/docs/screenshots/home.png" width="24%" alt="System features and scroll-to-top settings">
+  <img src="https://cdn.jsdelivr.net/gh/LShayc1owN/Jelly@160409a535a79ea88d5af75a7b6258603eea0591/docs/screenshots/dark.png" width="24%" alt="Dark mode">
+  <img src="https://cdn.jsdelivr.net/gh/LShayc1owN/Jelly@160409a535a79ea88d5af75a7b6258603eea0591/docs/screenshots/rules.png" width="24%" alt="Scroll-to-top rules">
+  <img src="https://cdn.jsdelivr.net/gh/LShayc1owN/Jelly@160409a535a79ea88d5af75a7b6258603eea0591/docs/screenshots/diagnostics.png" width="24%" alt="Diagnostics">
 </p>
 
 The interface uses Jetpack Compose and Material 3. It follows the system appearance by default and supports manually switching between light and dark modes.
